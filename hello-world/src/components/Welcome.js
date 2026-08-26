@@ -15,7 +15,9 @@ class Welcome extends Component {
 // The render method is a required method in class components that returns the JSX to be rendered on the screen.
 // Render method tells React what to display on the UI / Screen. In this case, it returns an <h1> element with the text "Class Component".
   render() {
-    return <h1> Class Component</h1>;
+    return (
+      <h1>Welcome, {this.props.name} a.k.a {this.props.heroname}</h1>
+    )
   }
 }
 

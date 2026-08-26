@@ -6,8 +6,17 @@ import Welcome from './components/Welcome';
 function App() {
   return (
     <div className="App">
-      <Greet />
-      <Welcome />
+      <Greet name="Alice"  heroname="Wonder Woman">
+        <p>This is children props</p>
+      </Greet>
+      <Greet name="Bob" heroname="Spiderman">
+        <button>Action</button>
+      </Greet>
+      <Greet name="Charlie" heroname="Batman"/>
+      
+      <Welcome name="David" heroname="Superman"/>
+      <Welcome name="Eve" heroname="Wonder Woman"/>
+      <Welcome name="Frank" heroname="Spiderman"/>
 
     </div>
   );
