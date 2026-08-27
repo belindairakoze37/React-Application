@@ -24,7 +24,10 @@ class Message extends Component {
         })
     }
     render() {
+// We add paranthesis to the return statement because the jsx code is written in multiple lines. 
+// If we don't add paranthesis, the return statement will only return the first line of the jsx code and the rest of the code will be ignored.
         return (
+// We need an enclosing div tag to wrap the jsx code because React wants only one/ single element to be returned.
             <div>
                 <h1>{this.state.message}</h1>
                 <button onClick={() => this.changeMessage()}>Subscribe</button>
